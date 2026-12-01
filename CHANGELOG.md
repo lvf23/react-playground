@@ -2,6 +2,22 @@
 
 Notable changes to this project are documented here.
 
+## [0.4.0]
+
+### Added
+
+- React Router navigation between the home page and the tic-tac-toe game.
+- shadcn/ui components, including reusable Button and Tabs components.
+
+### Changed
+
+- Navigation tabs are synchronized with the current route.
+- The tic-tac-toe game was moved to its own page, and project styles were reorganized with Tailwind CSS.
+
+### Security
+
+- Updated cross-spawn to 7.1.2 to address an npm audit vulnerability.
+
 ## [0.3.0]
 
 ### Added
