@@ -13,10 +13,14 @@ This project implements the tic-tac-toe game from the React tutorial, built with
 
 > Positions use zero-based indices: the top-left square is `(0, 0)`.
 
-## Routes
+## Application Routes
+
+The application uses React Router to navigate between pages. The navigation tabs reflect the current URL, and selecting a tab updates the route. Each page can also be opened directly using its URL.
 
 - `/`: Home page.
-- `/tictactoe`: Tic-tac-toe game.
+- `/tictactoe`: Playable tic-tac-toe game, with move history and controls to review previous moves.
+
+Routes are configured in `src/App.jsx`, and `BrowserRouter` is set up in `src/main.jsx`.
 
 ## Requirements
 
@@ -62,9 +66,11 @@ Vite will show the local URL to open in your browser.
 
 - React
 - React Router
+- Tailwind CSS
+- shadcn/ui
+- Base UI
 - Vite
 - JavaScript
-- CSS
 
 ## Changelog and Versioning
 
